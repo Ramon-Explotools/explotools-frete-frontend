@@ -307,7 +307,7 @@ input[type=number]::-webkit-inner-spin-button{opacity:.3}
 }
 .chip-me{background:#1565c0}
 .chip-fr{background:#c62828}
-.chip-en{background:#2e7d32}
+.chip-sf{background:#ef6c00}
 .chip-bp{background:#6a1b9a}
 .chip-err{background:#b71c1c}
 
@@ -633,7 +633,7 @@ const API = 'https://explotools-frete-api.onrender.com';
 const PLAT_COR = {
   'Melhor Envio': '#1565c0',
   'Frenet':       '#c62828',
-  'Envia':        '#2e7d32',
+  'SuperFrete':   '#ef6c00',
   'Braspress':    '#6a1b9a',
 };
 
@@ -952,7 +952,7 @@ function exibirResultados(data, semCnpj) {
   var plataformas = {};
   cotacoes.forEach(function(c) { plataformas[c.plataforma] = true; });
 
-  var chipMap = { 'Melhor Envio':'chip-me','Frenet':'chip-fr','Envia':'chip-en','Braspress':'chip-bp' };
+  var chipMap = { 'Melhor Envio':'chip-me','Frenet':'chip-fr','Braspress':'chip-bp','SuperFrete':'chip-sf' };
   document.getElementById('res-chips').innerHTML =
     Object.keys(plataformas).map(function(p) {
       return '<span class="chip ' + (chipMap[p]||'') + '">' + p + '</span>';
